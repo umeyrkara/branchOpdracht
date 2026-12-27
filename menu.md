@@ -2,6 +2,6 @@
 
 - soep: pompeoenensoep
 - hoofdgerecht: stoofvlees
-- prijs: 12 euro
+- prijs: 13 euro
 - dessert: tiramisu
 - drank: water
